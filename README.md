@@ -1,4 +1,6 @@
 # demo
 this is my first repository on github
 <br>
-author:Tanmay patil
+Author:Tanmay patil
+<br>
+This repo is about me.
